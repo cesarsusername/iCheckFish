@@ -20,6 +20,12 @@ class CaughtFish{
 class FishLog{
 +addFish(CaughtFish ): void
 +deleteFish(): void
+}
+class ImageIPRequest{
+}
+class ImageID{}
+class APIRequest{}
+class APIResponse{}
 
 /*Regulations class where the region class inherits its regulations. Similarly the fish species, shark species, and crustaceans can inherit their regulations.*/
 //general fish class with specific fish classes 
