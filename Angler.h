@@ -3,7 +3,7 @@
 
 #include <string>
 #include "CaughtFish.h"
-
+#include "FishLog.h"
 
 using namespace std;
 
@@ -18,4 +18,6 @@ class Angler{
 
     void newFish(CaughttFish caughtFish);
 
+    void displayFishHistory();
+    
 }

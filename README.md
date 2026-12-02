@@ -31,3 +31,5 @@ class APIResponse{}
 
 /*Regulations class where the region class inherits its regulations. Similarly the fish species, shark species, and crustaceans can inherit their regulations.*/
 //general fish class with specific fish classes 
+//for the first feature make a dummy api file with just the text or one single "int" that i can read and return.
+
