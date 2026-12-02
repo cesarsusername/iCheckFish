@@ -20,6 +20,8 @@ class CaughtFish{
 class FishLog{
 +addFish(CaughtFish ): void
 +deleteFish(): void
++fishHistory(): void 
++displayFishHistory
 }
 class ImageIPRequest{
 }
